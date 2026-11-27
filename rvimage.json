@@ -1,14 +1,14 @@
 {
-    "version": "v0.9.7",
+    "version": "v0.9.8",
     "bin": "rvimage.exe",
     "description": "Remote Viewer for Images and annotation tool written in Rust",
     "homepage": "https://github.com/bertiqwerty/rvimage",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bertiqwerty/rvimage/releases/download/v0.9.7/rvimage-v0.9.7-x86_64-pc-windows-msvc.zip",
-            "hash": "cc993e52b4cb3e1d6ca7f8e6c728bd5feaee870164a83ef13a106ba6607fc667",
-            "extract_dir": "rvimage-v0.9.7-x86_64-pc-windows-msvc"
+            "url": "https://github.com/bertiqwerty/rvimage/releases/download/v0.9.8/rvimage-v0.9.8-x86_64-pc-windows-msvc.zip",
+            "hash": "1f101dc4e3e761aca5dafe486a88bba940fa63eb4bf9c9fb2d3967811a27cc97",
+            "extract_dir": "rvimage-v0.9.8-x86_64-pc-windows-msvc"
         }
     },
     "autoupdate": {
